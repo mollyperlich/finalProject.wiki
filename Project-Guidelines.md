@@ -1,4 +1,4 @@
-Guidelines:
+## Guidelines:
 
 Find a problem worth solving, analyzing, or visualizing.
 
