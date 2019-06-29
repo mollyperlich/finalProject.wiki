@@ -16,5 +16,5 @@
 * if neither of the above two "No Action"
 
 ### Choose Text Analysis Algorithm
-### Split labelled data into Train/Test data
-### Train the train set and test on the test set
+* Split labelled data into Train/Test data
+* Train the train set and test on the test set
