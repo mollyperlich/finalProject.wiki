@@ -2,6 +2,11 @@
 * Historical Stock Price Data for AAPL
 * Historical news articles from a news source
 * Sample Layout: https://wallmine.com/nasdaq/aapl
+* News sources  APIs:  
+  News API: https://newsapi.org/  
+  New York Times: https://developer.nytimes.com/  
+  
+   
 
 ### Building the daily stock price return model for AAPL
 * Consider the price of stock S(d_1) on date d_1
