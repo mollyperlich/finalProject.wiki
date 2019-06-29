@@ -1,6 +1,7 @@
 ### Data Collection
 * Historical Stock Price Data for AAPL
 * Historical news articles from a news source
+* Sample Layout: https://wallmine.com/nasdaq/aapl
 
 ### Building the daily stock price return model for AAPL
 * Consider the price of stock S(d_1) on date d_1
