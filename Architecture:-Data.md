@@ -1,6 +1,8 @@
 ## Article Json
 
 {  
+"createdate" : "(int) date when the file was created",  
+"articles" :  "(array) list of the articles"   
 [  
   {  
   "title" : "Title of the article",  
