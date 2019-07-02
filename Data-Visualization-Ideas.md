@@ -4,6 +4,7 @@
 * decision: buy or sell or neutral
 * word cloud - highlights the highest frequency word
 * today's articles (running it on demand)
+  * display today's stock values and status
 * search date(s) range? (filtering ideas) 
   * pictures? title?
 * meta data for model and calcs and other values
