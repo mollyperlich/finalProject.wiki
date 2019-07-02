@@ -3,6 +3,8 @@
   * popup: open and close values, prediction for that day
   * https://observablehq.com/@d3/calendar-view
     * each cell show the prediction versus actual
+  * https://www.npmjs.com/package/calendar-heatmap-graph
+  * http://bl.ocks.org/KathyZ/c2d4694c953419e0509b
 * decision: buy or sell or neutral
 * word cloud - highlights the highest frequency word
 * today's articles (running it on demand)
