@@ -11,6 +11,7 @@
   * pictures? title?
 * meta data for model and calcs and other values
 * stock company background (wikipedia)  
-  
-  
-![](https://github.com/mollyperlich/finalProject/blob/master/Scott/Images/DesignIdea_Chart.png)
+<img src="https://github.com/mollyperlich/finalProject/blob/master/Scott/Images/DesignIdea_Chart.png" width='500'>
+<img src="https://github.com/mollyperlich/finalProject/blob/master/Scott/Images/DesignIdea_Chart_Types.png" width='300'>
+
+
