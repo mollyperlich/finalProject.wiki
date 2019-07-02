@@ -8,4 +8,4 @@
 * search date(s) range? (filtering ideas) 
   * pictures? title?
 * meta data for model and calcs and other values
-* 
+* stock company background (wikipedia)
