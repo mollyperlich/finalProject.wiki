@@ -10,4 +10,7 @@
 * search date(s) range? (filtering ideas) 
   * pictures? title?
 * meta data for model and calcs and other values
-* stock company background (wikipedia)
+* stock company background (wikipedia)  
+  
+  
+![](https://github.com/mollyperlich/finalProject/blob/master/Scott/Images/DesignIdea_Chart.png)
