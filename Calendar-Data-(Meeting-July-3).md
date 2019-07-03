@@ -11,6 +11,9 @@ There is a dictionary object, "CalendarData", that contains metadata for an indi
 * predicted: (string) calculated by the model which values include: "Buy", "Sell", "Hold", "Unknown"
 * actual: (string) calculated by actual stock performance, values include: "Buy", "Sell", "Hold", "Unknown"
 
+### Prepare Data
+There is a Jupyter Notebook that is used to prepare the "CalendarData"; Scott/PrepareData_Calendar.ipynb. The code uses the "News_With_Labels.json" to get the "actual" data. The code must be updated to get the "predicted" values once it becomes available; currently all the "predictive" data is "Unknown".
+
 ### Questions
 ##### 1 Predicted: Where to get values?
 Once the model has been completed, the list of "CalendarData" must be updated.  Is this completed?  What is the format of the predicted values?
