@@ -9,4 +9,8 @@ Data required to power the calendar visualization is stored within AWS S3. It is
 * "predicted": (string) model calculation; "Buy", "Sell", "Hold", "Unknown"
 * "actual": (string) calculated from actual stock results; "Buy", "Sell", "Hold", "Unknown"
 
-https://finalprojectcalendardata.s3-us-west-2.amazonaws.com/calendarData_2.json
+_Version 1:_  
+https://finalprojectcalendardata.s3-us-west-2.amazonaws.com/calendarData_2.json  
+  
+_Version 2:_
+https://finalprojectcalendardata.s3-us-west-2.amazonaws.com/calendarData_3.json
