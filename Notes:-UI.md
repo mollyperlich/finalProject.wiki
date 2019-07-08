@@ -14,3 +14,15 @@ https://finalprojectcalendardata.s3-us-west-2.amazonaws.com/calendarData_2.json
   
 _Version 2:_  
 https://finalprojectcalendardata.s3-us-west-2.amazonaws.com/calendarData_3.json
+
+
+
+#### Monday
+# Calendar Data
+New file created based on recent change in calculation
+
+# Change parameters to articleForDate.updateArticlesDetails
+Now includes "actualResult" (string) that is used to change the color of the div that includes the actual data. Use same method to store property with rect; potentially this is already done when setting color.
+
+# Update style.css with colors from calendar
+The articles shows div with change in background based on the actual results; 
