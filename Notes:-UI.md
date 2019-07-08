@@ -12,5 +12,5 @@ Data required to power the calendar visualization is stored within AWS S3. It is
 _Version 1:_  
 https://finalprojectcalendardata.s3-us-west-2.amazonaws.com/calendarData_2.json  
   
-_Version 2:_
+_Version 2:_  
 https://finalprojectcalendardata.s3-us-west-2.amazonaws.com/calendarData_3.json
