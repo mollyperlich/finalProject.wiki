@@ -15,11 +15,21 @@
 * Based on a series of r(d_i) values construct a lognormal model of stock price returns
 * Identify the 10th percentile and the 90th percentile of r(d_i)
 
-### Labeling News Articles
-* Consider an news article N(d_i) that published on d_i date
+### Labeling A News Article Based on a Single Stock
+* Consider a news article N(d_i) that published on d_i date
 * if r(d_i) is > 90th percentile then label as "Buy"
 * if r(d_i) is < 10th percentile then label as "Sell"
 * if neither of the above two "Hold"
+
+### Labeling News articles based on 575 stocks
+* Once we have the buy/sell/hold label for each stock for a given day, we use the aggregate counts in each category
+* to decide on a label for that day
+* We utilize a multivariate normal distribution to simulate 10,000 days worth of stock prices for each stock
+* Each stock is labelled as buy/sell/hold for each day of the 10000 days.
+* The aggregate counts of buy/sell/hold for each day is calculated
+* This yield a conditional distribution of buy counts while fixing sell/hold, and similarly other way around.
+* Conditional distribution can be used to determine 90th percentile of the aggregate counts for a given day
+* Based on the 90th percentile of the conditional distributions, a buy/sell/hold label is calculated for a given day.
 
 ### Choose Text Analysis Algorithm
 * Split labelled data into Train/Test data
