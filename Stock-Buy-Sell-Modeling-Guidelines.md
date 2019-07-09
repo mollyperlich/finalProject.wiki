@@ -25,7 +25,7 @@
 * Once we have the buy/sell/hold label for each stock for a given day, we use the aggregate counts in each category
 * to decide on a label for that day
 * We utilize a multivariate normal distribution to simulate 10,000 days worth of stock prices for each stock
-* Each stock is labelled as buy/sell/hold for each day of the 10000 days.
+* Each stock is labelled as buy/sell/hold for each day of the 10,000 days.
 * The aggregate counts of buy/sell/hold for each day is calculated
 * This yield a conditional distribution of buy counts while fixing sell/hold, and similarly other way around.
 * Conditional distribution can be used to determine 90th percentile of the aggregate counts for a given day
