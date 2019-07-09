@@ -1,8 +1,10 @@
 ## Data Collection
+_New York Times_
 * Collect data from New York Times Restful endpoints.
 * Two year study period; July 1, 2017 until June 30, 2019
 * Up to 10 articles per day; publish date
 * Query for the following categories: "Business" "Business Day" "Technology" "Personal Tech" "Politics" 
+* NY Times has limitations on API; only allow 10 queries per second. Had to sleep for six seconds before each request to ensure that the API would not deny requests.
 * Stored within JSON with following schema:
   * title: title of the article
   * category: NY Times category
