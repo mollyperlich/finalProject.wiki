@@ -21,4 +21,3 @@ _Article Details_
 
 ## Future
 * Multiple datasets. Only using NY Times, use other sources
-* 
