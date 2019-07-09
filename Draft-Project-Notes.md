@@ -19,7 +19,8 @@ _Article Details_
 * Using AWS DynamoDB to store the details of the NY Times articles
 * Each NY Times article loaded as single record within DynamoDB from Jupyter Notebook.
 * Created secondary index on date column; as integer; to allow for querying the table.
-* Use AWS Lambda function to create rest endpoint to allow UI to get the articles for the date.
+* Use AWS Lambda function to create rest endpoint to allow UI to get the articles for the date.  
+  
 _Calendar Data_
 * For each date within the study period, display information on the prediction/actual.
 * Source data stored within .JSON with the following schema
