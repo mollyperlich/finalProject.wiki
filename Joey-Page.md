@@ -15,6 +15,7 @@ Building the Model:
 
 5. Some of the rows have little to no content (threshold: less than 100 words)
 - Delete these data entries to reduce risk of error in the model (about 100 entries deleted)
+![](https://user-images.githubusercontent.com/46009245/60940743-692c9d80-a291-11e9-8ac4-bba1bcd55c75.png)
 
 6. Split the data set into training/testing set
 - Because the data is so heavily biased towards the holding parameter, stratify the sampling (700 from each category)
