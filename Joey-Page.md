@@ -8,3 +8,22 @@ Building the Model:
 
 3. Take a look at the spread of the data
 ![](https://user-images.githubusercontent.com/46009245/60940306-db9c7e00-a28f-11e9-94c4-e8927aab84bc.JPG)
+
+4. Pre-process the text 
+- clean up upper casing/punctuation/symbols/spacing
+- Delete stop words
+
+5. Some of the rows have little to no content (threshold: less than 100 words)
+- Delete these data entries to reduce risk of error in the model (about 100 entries deleted)
+
+6. Split the data set into training/testing set
+- Because the data is so heavily biased towards the holding parameter, stratify the sampling (700 from each category)
+- Unfortunately, because of this, we are losing a lot of valuable data. If more time was permissible, I could run multiple iterations for each model each with different random samples from the large bin
+
+7. Data has now been converted, cleaned, prepped, and split
+- Run 5 different text classification models
+- Models to be evaluated on accuracy score, recall, and precision
+
+8. Choose best model
+- Random Forests gave me the best results with accuracy over 60% across the board
+
